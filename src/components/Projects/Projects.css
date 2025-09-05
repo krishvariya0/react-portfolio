@@ -1,0 +1,148 @@
+.projects {
+  background-color: var(--background-light);
+  padding: var(--section-padding);
+}
+
+.projects__grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.projects__card {
+  background-color: white;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-normal);
+}
+
+.projects__card:hover {
+  transform: translateY(-10px);
+}
+
+.projects__card:hover .projects__image {
+  transform: scale(1.05);
+}
+
+.projects__image-container {
+  position: relative;
+  padding-top: 60%;
+  overflow: hidden;
+}
+
+.projects__image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.projects__content {
+  padding: 1.5rem;
+}
+
+.projects__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.projects__description {
+  color: var(--text-dark);
+  opacity: 0.8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.projects__tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.projects__tech {
+  background-color: var(--background-light);
+  color: var(--primary-color);
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--border-radius-full);
+}
+
+.projects__links {
+  display: flex;
+  gap: 1rem;
+}
+
+.projects__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  transition: color var(--transition-fast);
+}
+
+.projects__link:hover {
+  color: var(--primary-color);
+}
+
+@media (min-width: 768px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .projects {
+    background-color: var(--background-dark);
+  }
+
+  .projects__card {
+    background-color: var(--background-dark);
+  }
+
+  .projects__title {
+    color: var(--text-light);
+  }
+
+  .projects__description {
+    color: var(--text-light);
+    opacity: 0.8;
+  }
+
+  .projects__tech {
+    background-color: var(--background-dark);
+  }
+
+  .projects__link {
+    color: var(--text-light);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects__card {
+    transition: none;
+  }
+
+  .projects__card:hover {
+    transform: none;
+  }
+
+  .projects__image {
+    transition: none;
+  }
+
+  .projects__card:hover .projects__image {
+    transform: none;
+  }
+
+  .projects__link {
+    transition: none;
+  }
+}

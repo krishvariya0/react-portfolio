@@ -1,0 +1,47 @@
+.not-found {
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--background-light);
+}
+
+.not-found__content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.not-found h1 {
+  font-size: 6rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.not-found h2 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.not-found p {
+  color: var(--text-dark);
+  opacity: 0.8;
+  margin-bottom: 2rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .not-found {
+    background-color: var(--background-dark);
+  }
+
+  .not-found h2 {
+    color: var(--text-light);
+  }
+
+  .not-found p {
+    color: var(--text-light);
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,12 @@
+@import '../../variables.scss';
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-md;
+  overflow: hidden;
+  
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}

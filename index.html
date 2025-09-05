@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="description" content="Professional portfolio showcasing web development projects and skills. Frontend developer specializing in React, TypeScript, and modern web technologies." />
+    <meta property="og:title" content="Your Name - Web Developer Portfolio" />
+    <meta property="og:description" content="Professional portfolio showcasing web development projects and skills. Frontend developer specializing in React, TypeScript, and modern web technologies." />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Preload critical fonts -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+    
+    <title>Your Name - Web Developer Portfolio</title>
+    
+    <!-- Critical CSS -->
+    <style>
+      :root {
+        --primary: #4f46e5;
+        --background: #f9fafb;
+        --text: #111827;
+      }
+      [data-theme='dark'] {
+        --primary: #6366f1;
+        --background: #111827;
+        --text: #f9fafb;
+      }
+      body {
+        margin: 0;
+        background-color: var(--background);
+        color: var(--text);
+      }
+      .loading-spinner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#main" class="sr-only">Skip to main content</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
