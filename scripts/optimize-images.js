@@ -19,7 +19,7 @@ async function optimizeImages() {
       const inputPath = path.join(inputDir, file);
       const image = sharp(inputPath);
       
-      // Generate WebP version
+      // Generete WebP version
       await image.clone()
         .webp({ quality: 80 })
         .toFile(path.join(inputDir, file.replace(/\.(jpg|jpeg|png)$/i, '.webp')));
